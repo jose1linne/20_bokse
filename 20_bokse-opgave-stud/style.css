@@ -1,0 +1,269 @@
+/* ******************INDSTILLINGER For opgave 1-20*************** */
+/* ***************Det er herunder du skal rette:***************** */
+
+/*-------------------------------boks 1--------------------------------*/
+
+.box1 .content {
+  /*Her styles teksten*/
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+  text-shadow: 5px 5px 10px magenta;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+
+.box2 .content {
+  font-family: "Open Sans", sans-serif;
+  font-size: 23px;
+  font-weight: 300;
+}
+
+/*-------------------------------boks 3--------------------------------*/
+
+.box3 .content {
+  color: rgb(34 138 5);
+  font-size: 20px;
+  text-indent: 25px;
+  text-shadow: 1px 1px 2px #98f500;
+}
+.box3 .content p::first-letter {
+  font-size: 50px;
+  color: #1465d2;
+}
+
+/*-------------------------------boks 4--------------------------------*/
+
+.box4 .content {
+  color: #d80000;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+
+@font-face {
+  /*Her har jeg skrevet @font-face koden for dig - i den næste opgave skal du selv skrive den*/
+  font-family: minFont;
+  src: url("elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+}
+
+.box5 .content {
+  font-family: minFont;
+  src: url("elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+  color: #ffab00;
+  font-size: 64px;
+}
+
+/*-------------------------------boks 6--------------------------------*/
+
+@font-face {
+  /*Minder om forrige eksempel - husk at bruge et andet navn*/
+
+  font-family: "russianoregular";
+  src: url("russiano/russiano-webfont.woff2") format("woff2"),
+    url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box6 .content {
+  /*Her skriver du koden og bruger fonten (minAndenFont)*/
+  font-family: "russianoregular";
+  src: url("russiano/russiano-webfont.woff2") format("woff2"),
+    url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  color: #cd2c03;
+  font-size: 50px;
+}
+
+/*-------------------------------boks 7--------------------------------*/
+
+.box7 .content {
+  font-family: krona one;
+  color: #1496d2;
+  font-size: 41px;
+}
+
+/*-------------------------------boks 8--------------------------------*/
+
+.box8 .content {
+  font-family: Pacifico;
+  color: #9c30dd;
+  font-size: 59px;
+}
+
+/*-------------------------------boks 9--------------------------------*/
+
+.box9 .content {
+  background-color: #d8f19e;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+/*-------------------------------boks 10--------------------------------*/
+
+.box10 .content {
+  font-size: 20px;
+  letter-spacing: 1px;
+  background-color: #effcff;
+}
+
+/*-------------------------------boks 11--------------------------------*/
+
+.box11 .content a {
+  color: #ff6138;
+  text-decoration: solid;
+  font-weight: bolder;
+}
+
+/*-------------------------------boks 12--------------------------------*/
+
+.box12 .content {
+  background-image: url(./bg_images/himmel.jpeg);
+  background-size: cover;
+  font-size: 31px;
+  font-weight: bolder;
+  color: #b52c09;
+
+  /*Her styles teksten*/
+}
+
+/*-------------------------------boks 13--------------------------------*/
+
+.box13 .content {
+  background-image: url(bg_images/himmel.jpeg);
+  background-clip: text;
+  background-size: 100%;
+  color: transparent;
+  font-size: 61px;
+  font-weight: bolder;
+}
+
+/*-------------------------------boks 14--------------------------------*/
+
+.box14 .content {
+  background: linear-gradient(#ff38d1, #ff8e0085, #ff2c2c);
+  font-size: 30px;
+  font-style: italic;
+  color: #ffffff;
+  text-align: right;
+
+  /*Her styles teksten*/
+}
+
+/*-------------------------------boks 15--------------------------------*/
+
+.box15 .content {
+  background-image: url(bg_images/blomst.png),
+    linear-gradient(
+      to right,
+      rgb(251, 193, 76),
+      rgb(251, 192, 255),
+      rgb(51, 164, 245)
+    );
+  background-repeat: no-repeat;
+  background-position: 90% 90%;
+  background-size: 25%, 100%;
+}
+/*-------------------------------boks 16--------------------------------*/
+
+.box16 .content {
+  background: repeating-radial-gradient(
+    circle at 0 0,
+    black,
+    maroon,
+    pink,
+    white 40px
+  );
+}
+
+/*-------------------------------boks 17--------------------------------*/
+
+.box17 .content {
+  background-image: url(./bg_images/himmel.jpeg);
+  background-size: 250px;
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: space-around;
+  /*Kode som sætter baggrundsbillede (himmel.jpg ind)    */
+}
+
+/*Kunne gøres smartere, men så blev det lidt for besværligt for de studerende:*/
+
+.box17 .content .kvadrat1 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+  background-image: url(./bg_images/blomst.png);
+  background-size: 100px;
+  background-color: #ffe139;
+
+  /*Indsæt selv blomsten med background-image og background-size*/
+
+  /*Baggrundsfarve*/
+}
+
+.box17 .content .kvadrat2 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+  background-image: url(./bg_images/blomst.png);
+  background-size: 100px;
+  background-color: #ffe13980;
+
+  /*Indsæt blomsten med background-image og background-size*/
+
+  /*Baggrundsfarve*/
+}
+
+/*-------------------------------boks 18--------------------------------*/
+
+.box18 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: center;
+  background-image: url(./bg_images/blue.jpeg);
+  background-size: 320px;
+  /*Indsæt blåt baggrundsbillede*/
+}
+
+.box18 .content .kvadrat {
+  /*Styling af boksen: width & height*/
+  width: 100px;
+  height: 100px;
+  /*Indsæt blomsten med background-image og background-size*/
+  background-image: url(./bg_images/blomst.png);
+  background-size: 100px;
+  /*Brug filter så blomsten får en sepia toning*/
+  filter: sepia(100%);
+}
+
+/*-------------------------------boks 19--------------------------------*/
+.box19 .content {
+  background: radial-gradient(
+    circle,
+    rgb(246, 255, 148) 0%,
+    orange 20%,
+    rgba(252, 70, 107, 1) 49%
+  );
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  color: #ffffff;
+}
+
+/*-------------------------------boks 20--------------------------------*/
+
+/*Her kan du lave din egen gradient*/
+.box20 .content {
+  background-image: url(./bg_images/mit_billede.jpeg);
+  background-size: 320px;
+  font-size: 20px;
+  color: #1465d2;
+}
